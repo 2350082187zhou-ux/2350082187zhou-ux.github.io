@@ -50,20 +50,6 @@
       "source": "community"
     },
     {
-      "id": "ctrsa",
-      "short": "CT-RSA",
-      "name": "RSA Conference Cryptographers’ Track",
-      "year": 2027,
-      "location": "San Francisco, CA, USA",
-      "dates": "April 5-8",
-      "label": "Cryptography",
-      "theme": "violet",
-      "tier": "additional",
-      "official": "https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/",
-      "note": "",
-      "source": "community"
-    },
-    {
       "id": "dimva",
       "short": "DIMVA",
       "name": "The Conference on Detection of Intrusions and Malware & Vulnerability Assessment",
@@ -163,21 +149,6 @@
     }
   ],
   "events": [
-    {
-      "id": "auto-ctrsa-2027-2026-10-22-1",
-      "conf": "ctrsa",
-      "year": 2027,
-      "cycle": "Main deadline",
-      "kind": "paper",
-      "label": "Full paper submission · community listed",
-      "iso_utc": "2026-10-23T11:59:00Z",
-      "local_date": "2026-10-22",
-      "local_time": "23:59",
-      "zone_label": "AoE (UTC−12)",
-      "original": "2026-10-22 23:59",
-      "source": "community",
-      "official": "https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/"
-    },
     {
       "id": "auto-host-2027-2026-11-08-1",
       "conf": "host",
