@@ -8,6 +8,20 @@
   },
   "conferences": [
     {
+      "id": "ccs",
+      "short": "ACM CCS",
+      "name": "ACM Conference on Computer and Communications Security",
+      "year": 2027,
+      "location": "Atlanta, GA, USA",
+      "dates": "October 11-15",
+      "label": "Security",
+      "theme": "violet",
+      "tier": "top4",
+      "official": "https://www.sigsac.org/ccs/CCS2027/",
+      "note": "Based on draft CFP. Abstract registration required (Jan. 11 for cycle1, Apr. 12 for cycle 2).",
+      "source": "community"
+    },
+    {
       "id": "wisec",
       "short": "ACM WiSec",
       "name": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
@@ -240,6 +254,21 @@
       "official": "https://asiaccs2027.cityu.edu.mo/home/index.html"
     },
     {
+      "id": "auto-ccs-2027-2027-01-15-1",
+      "conf": "ccs",
+      "year": 2027,
+      "cycle": "Cycle 1",
+      "kind": "paper",
+      "label": "Full paper submission · community listed",
+      "iso_utc": "2027-01-16T11:59:00Z",
+      "local_date": "2027-01-15",
+      "local_time": "23:59",
+      "zone_label": "AoE (UTC−12)",
+      "original": "2027-01-15 23:59",
+      "source": "community",
+      "official": "https://www.sigsac.org/ccs/CCS2027/"
+    },
+    {
       "id": "auto-ches-2027-2027-01-15-1",
       "conf": "ches",
       "year": 2027,
@@ -373,6 +402,21 @@
       "original": "2027-04-15 23:59",
       "source": "community",
       "official": "https://ches.iacr.org/2027/"
+    },
+    {
+      "id": "auto-ccs-2027-2027-04-19-2",
+      "conf": "ccs",
+      "year": 2027,
+      "cycle": "Cycle 2",
+      "kind": "paper",
+      "label": "Full paper submission · community listed",
+      "iso_utc": "2027-04-20T11:59:00Z",
+      "local_date": "2027-04-19",
+      "local_time": "23:59",
+      "zone_label": "AoE (UTC−12)",
+      "original": "2027-04-19 23:59",
+      "source": "community",
+      "official": "https://www.sigsac.org/ccs/CCS2027/"
     }
   ]
 }
